@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next { height: 100%; }
+.grid-container { position: relative; }
+.handle { width:14px; height:14px; border-radius:3px; position:absolute; right:-8px; bottom:-8px; touch-action:none; }
